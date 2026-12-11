@@ -1,0 +1,9 @@
+"dataset","test","n_tested","FDR_0.05","Bonferroni"
+"PFBS","Overall F-test",45627,15,4
+"PFBS","Dose-trend test",45627,6,1
+"PFBS","Combined (union)",45627,21,5
+"GSE319292","Overall F-test",19339,646,42
+"GSE319292","Dose-trend test",19339,761,8
+"GSE319292","Combined (union)",19339,1207,49
+"GSE319292","Arsenic trend",19339,34,12
+"GSE319292","Uranium trend",19339,1409,13

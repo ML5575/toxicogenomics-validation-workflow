@@ -1,0 +1,6 @@
+"dataset","nrepeat","mean_BER"
+"PFBS",10,0.5562
+"PFBS",20,0.5583
+"PFBS",50,0.5588
+"PFBS",100,0.5444
+"PFBS",200,0.5465

@@ -1,0 +1,4 @@
+"test","n_tested","FDR_0.05","Bonferroni"
+"Overall F-test",45627,15,4
+"Dose-trend test",45627,6,1
+"Combined (union)",45627,21,5

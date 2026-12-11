@@ -1,0 +1,5 @@
+"dataset","test","n_total","n_tests","median_effect","mde_nominal","mde_bonferroni","required_n_bonferroni"
+"PFBS","ANOVA F-test",12,45627,1.4,1.223,5.894,9
+"GSE319292","ANOVA F-test",24,19339,1.039,0.849,2.145,9
+"GSE319292_arsenic","Dose-trend regression",12,19339,0.727,0.806,10.423,54
+"GSE319292_uranium","Dose-trend regression",12,19339,0.967,0.806,10.423,43

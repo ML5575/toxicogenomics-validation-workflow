@@ -1,0 +1,4 @@
+"comparison","n_common","pct_concordant","binom_p"
+"Control vs. 16uM",11,18.2,0.0654
+"Control vs. 32uM",11,9.1,0.0117
+"16uM vs. 32uM (within GSE114356)",11,45.5,1

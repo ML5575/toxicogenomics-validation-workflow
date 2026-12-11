@@ -1,0 +1,3 @@
+"evaluation","ncomp","keepX","BER","accuracy_pct"
+"Naive resubstitution (reproduces original thesis)",2,"20/201",0,100
+"Nested cross-validation (this study)",2,"20/201",0.6479,50
